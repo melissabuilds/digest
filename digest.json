@@ -1,6 +1,22 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-12-01",
   "runs": [
+    {
+      "date": "2026-12-01",
+      "summary": null,
+      "findings": [
+        {
+          "name": "Klaviyo",
+          "url": "https://www.klaviyo.com/whats-new",
+          "new": [
+            "Knowledge page updates for Customer Agent (2026-11-30)",
+            "Shopify anonymous backfill support (2026-11-25)",
+            "Organization prefix on French SMS update (2026-11-25)",
+            "Mindbody Integration Enhancements (2026-11-23)"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-11-24",
       "summary": null,

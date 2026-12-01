@@ -1,6 +1,6 @@
 {
   "Attentive": {
-    "checked": "2026-11-27",
+    "checked": "2026-12-01",
     "entries": [
       "Recent announcements and press releases",
       "In the news",
@@ -28,7 +28,7 @@
     ]
   },
   "Attentive release notes": {
-    "checked": "2026-11-27",
+    "checked": "2026-12-01",
     "entries": [
       "Release Notes - Q3 2026: AI Grow: Turn more website traffic into subscribers",
       "Release Notes - Q3 2026: Deliverability Dashboard: Monitor email deliverability health at a glance",
@@ -92,7 +92,7 @@
     ]
   },
   "Braze": {
-    "checked": "2026-11-27",
+    "checked": "2026-12-01",
     "entries": [
       "2026 Release Notes",
       "https://www.braze.com/docs/releases/2026/1_8_26",
@@ -154,12 +154,16 @@
     ]
   },
   "Klaviyo": {
-    "checked": "2026-11-27",
+    "checked": "2026-12-01",
     "entries": [
+      "Knowledge page updates for Customer Agent (2026-11-30)",
+      "Shopify anonymous backfill support (2026-11-25)",
+      "Organization prefix on French SMS update (2026-11-25)",
       "Composer Mobile App iOS and Android 1.3: Set up, Brand Kits and Approvals (2026-11-23)",
       "Send to Composer buttons in Artifacts (2026-11-23)",
       "Artifact storage in Composer (2026-11-23)",
       "Artifact Library in Composer (2026-11-23)",
+      "Mindbody Integration Enhancements (2026-11-23)",
       "Klaviyo Starter app in Shopify (2026-11-20)",
       "Automatic tagging with custom tags in Helpdesk (2026-11-20)",
       "Onboarding skills for Klaviyo MCP (2026-11-20)",

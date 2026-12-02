@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "runs": [
+    {
+      "date": "2026-12-02",
+      "summary": null,
+      "findings": [
+        {
+          "name": "Attentive",
+          "url": "https://www.attentive.com/press",
+          "new": [
+            "https://www.attentive.com/press-releases/brands-using-attentives-ai-generated-174-more-total-revenue-across-sms-and-email-during-cyber-week-2026"
+          ]
+        },
+        {
+          "name": "Klaviyo",
+          "url": "https://www.klaviyo.com/whats-new",
+          "new": [
+            "Rich text macros for Helpdesk (2026-12-01)"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-01",
       "summary": null,

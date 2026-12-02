@@ -1,10 +1,11 @@
 {
   "Attentive": {
-    "checked": "2026-12-01",
+    "checked": "2026-12-02",
     "entries": [
       "Recent announcements and press releases",
       "In the news",
       "Press releases",
+      "https://www.attentive.com/press-releases/brands-using-attentives-ai-generated-174-more-total-revenue-across-sms-and-email-during-cyber-week-2026",
       "https://www.attentive.com/press-releases/attentive-mcp-launches-on-snowflake-marketplace",
       "https://www.attentive.com/press-releases/attentives-new-ceo-eric-miao-sets-new-vision-to-transform-how-brands-market-to-consumers",
       "https://www.attentive.com/press-releases/pacsun-selects-attentive-to-power-its-next-generation-of-customer-engagement",
@@ -23,12 +24,11 @@
       "https://www.attentive.com/press-releases/attentive-drives-nearly-2-billion-in-revenue-for-brands-in-its-best-cyber-week-on-record",
       "https://www.attentive.com/press-releases/attentive-introduces-smarter-simpler-features-for-brands-to-engage-customers",
       "https://www.attentive.com/press-releases/forbes-2025-cloud-100",
-      "https://www.attentive.com/press-releases/reinventing-whats-possible-in-the-inbox-attentive-surges-past-1-000-email-customers-launches-ai-pro-for-email",
-      "https://www.attentive.com/press-releases/attentive-launches-bi-directional-data-share-integration-on-snowflake-marketplace"
+      "https://www.attentive.com/press-releases/reinventing-whats-possible-in-the-inbox-attentive-surges-past-1-000-email-customers-launches-ai-pro-for-email"
     ]
   },
   "Attentive release notes": {
-    "checked": "2026-12-01",
+    "checked": "2026-12-02",
     "entries": [
       "Release Notes - Q3 2026: AI Grow: Turn more website traffic into subscribers",
       "Release Notes - Q3 2026: Deliverability Dashboard: Monitor email deliverability health at a glance",
@@ -92,7 +92,7 @@
     ]
   },
   "Braze": {
-    "checked": "2026-12-01",
+    "checked": "2026-12-02",
     "entries": [
       "2026 Release Notes",
       "https://www.braze.com/docs/releases/2026/1_8_26",
@@ -154,8 +154,9 @@
     ]
   },
   "Klaviyo": {
-    "checked": "2026-12-01",
+    "checked": "2026-12-02",
     "entries": [
+      "Rich text macros for Helpdesk (2026-12-01)",
       "Knowledge page updates for Customer Agent (2026-11-30)",
       "Shopify anonymous backfill support (2026-11-25)",
       "Organization prefix on French SMS update (2026-11-25)",

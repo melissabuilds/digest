@@ -1,6 +1,65 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "runs": [
+    {
+      "date": "2026-12-03",
+      "summary": null,
+      "findings": [
+        {
+          "name": "Attentive",
+          "url": "https://help.attentive.com/hc/en-us/sections/41724068404500-Release-Notes",
+          "new": [
+            "https://help.attentive.com/hc/en-us/articles/41821718724884-Release-Notes-Q3-2025",
+            "https://help.attentive.com/hc/en-us/articles/43322009548180-Release-Notes-Q4-2025"
+          ],
+          "details": {
+            "https://help.attentive.com/hc/en-us/articles/41821718724884-Release-Notes-Q3-2025": {
+              "Easy-to-use": [
+                "Email Brand Styles"
+              ],
+              "Personalization": [
+                "Personalized Email “From” & Subject Lines"
+              ]
+            },
+            "https://help.attentive.com/hc/en-us/articles/43322009548180-Release-Notes-Q4-2025": {
+              "Stay visible, compliant, and connected": [
+                "Audience Size Controls for Audiences AI",
+                "Sign-Up Unit A/B Test Scheduling",
+                "State Specific Quiet Hours",
+                "Campaigns: Uneven Split Across Variants",
+                "Campaigns: See A/B Test Details in the UI",
+                "Barcode Content Generation",
+                "Inbox Visibility Tools",
+                "Two-tap™ for Desktop",
+                "Pre-filled sign up units"
+              ],
+              "Agentic AI that optimizes performance": [
+                "Campaigns and Journeys List View Update",
+                "Specify Journey Send Day/Time",
+                "Preview SMS Messages as Subscriber",
+                "Pre-Engagement with Preference Collection",
+                "Personalized Email “From” & Subject Lines",
+                "Journey Branching Criteria",
+                "Apply Real-Time Journey Updates",
+                "AI Pro Model Upgrade",
+                "Email Brand Styles",
+                "AI Email Template Generation",
+                "Predictive Analytics"
+              ],
+              "Extend Attentive data in more channels": [
+                "Yotpo Enhancements",
+                "Salesforce Marketing Cloud Data Sync",
+                "Homepage with Omni-Channel Metric",
+                "Push Notifications & Reporting",
+                "Tapcart Push Integration w/Push",
+                "Google Ads Audience Syncing",
+                "Dynamic auto–generated coupons for Shopify"
+              ]
+            }
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "summary": null,

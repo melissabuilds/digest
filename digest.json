@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "runs": [
+    {
+      "date": "2026-12-04",
+      "summary": null,
+      "findings": [
+        {
+          "name": "Klaviyo",
+          "url": "https://www.klaviyo.com/whats-new",
+          "new": [
+            "Custom CSS & HTML in Forms (2026-12-04)",
+            "Flexible intervals for gradual sending (2026-12-04)",
+            "Live translation in Customer Agent and Helpdesk (2026-12-03)",
+            "Brand Library Redesign (2026-12-03)",
+            "Send videos and PDFs over WhatsApp from Helpdesk (2026-12-03)",
+            "Audience locks closer to Send when determining recipients at send time (2026-12-02)"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "summary": null,

@@ -1,6 +1,6 @@
 {
   "Attentive": {
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "entries": [
       "Recent announcements and press releases",
       "In the news",
@@ -28,7 +28,7 @@
     ]
   },
   "Attentive release notes": {
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "entries": [
       "Release Notes - Q3 2025: Analytics Dashboard",
       "Release Notes - Q3 2025: Yotpo Integration",
@@ -85,7 +85,7 @@
     ]
   },
   "Braze": {
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "entries": [
       "2026 Release Notes",
       "https://www.braze.com/docs/releases/2026/1_8_26",
@@ -147,8 +147,14 @@
     ]
   },
   "Klaviyo": {
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "entries": [
+      "Custom CSS & HTML in Forms (2026-12-04)",
+      "Flexible intervals for gradual sending (2026-12-04)",
+      "Live translation in Customer Agent and Helpdesk (2026-12-03)",
+      "Brand Library Redesign (2026-12-03)",
+      "Send videos and PDFs over WhatsApp from Helpdesk (2026-12-03)",
+      "Audience locks closer to Send when determining recipients at send time (2026-12-02)",
       "Rich text macros for Helpdesk (2026-12-01)",
       "Knowledge page updates for Customer Agent (2026-11-30)",
       "Shopify anonymous backfill support (2026-11-25)",

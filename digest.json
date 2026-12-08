@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-08",
   "runs": [
+    {
+      "date": "2026-12-08",
+      "summary": null,
+      "findings": [
+        {
+          "name": "Klaviyo",
+          "url": "https://www.klaviyo.com/whats-new",
+          "new": [
+            "Composer App Global Availability (2026-12-07)",
+            "Template Content View in Email Editor (2026-12-07)",
+            "Search in the Image Library (2026-12-07)",
+            "Audit, edit, and create in Customer Hub from Composer (2026-12-04)"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "summary": null,

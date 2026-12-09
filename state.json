@@ -1,6 +1,6 @@
 {
   "Attentive": {
-    "checked": "2026-12-08",
+    "checked": "2026-12-09",
     "entries": [
       "Recent announcements and press releases",
       "In the news",
@@ -28,7 +28,7 @@
     ]
   },
   "Attentive release notes": {
-    "checked": "2026-12-08",
+    "checked": "2026-12-09",
     "entries": [
       "Release Notes - Q3 2025: Analytics Dashboard",
       "Release Notes - Q3 2025: Yotpo Integration",
@@ -85,7 +85,7 @@
     ]
   },
   "Braze": {
-    "checked": "2026-12-08",
+    "checked": "2026-12-09",
     "entries": [
       "2026 Release Notes",
       "https://www.braze.com/docs/releases/2026/1_8_26",
@@ -147,8 +147,10 @@
     ]
   },
   "Klaviyo": {
-    "checked": "2026-12-08",
+    "checked": "2026-12-09",
     "entries": [
+      "Ctrl+F in Flow Builder (2026-12-08)",
+      "Shopify unsubscribes carry over to Klaviyo (2026-12-08)",
       "Composer App Global Availability (2026-12-07)",
       "Template Content View in Email Editor (2026-12-07)",
       "Search in the Image Library (2026-12-07)",

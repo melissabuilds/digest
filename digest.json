@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "runs": [
+    {
+      "date": "2026-12-09",
+      "summary": null,
+      "findings": [
+        {
+          "name": "Klaviyo",
+          "url": "https://www.klaviyo.com/whats-new",
+          "new": [
+            "Ctrl+F in Flow Builder (2026-12-08)",
+            "Shopify unsubscribes carry over to Klaviyo (2026-12-08)"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "summary": null,

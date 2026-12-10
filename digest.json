@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "runs": [
+    {
+      "date": "2026-12-10",
+      "summary": null,
+      "findings": [
+        {
+          "name": "Klaviyo",
+          "url": "https://www.klaviyo.com/whats-new",
+          "new": [
+            "Enhanced bulk actions in Forms (2026-12-08)",
+            "Country-level breakdown in Forms (2026-12-07)"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "summary": null,

@@ -1,6 +1,75 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "runs": [
+    {
+      "date": "2026-12-11",
+      "summary": null,
+      "findings": [
+        {
+          "name": "Braze",
+          "url": "https://www.braze.com/docs/releases/2026/",
+          "new": [
+            "https://www.braze.com/docs/releases/2026/12_10_26"
+          ],
+          "details": {
+            "https://www.braze.com/docs/releases/2026/12_10_26": {
+              "Data & Reporting": [
+                "eCommerce recommended events (basic and nested properties)",
+                "Recently viewed products",
+                "Email notifications for scheduled merges",
+                "Import status for Data Objects bulk imports",
+                "Cloud Data Ingestion: IAM role authentication for Amazon Redshift",
+                "Cloud Data Ingestion: Alerts for CDI Segment Extensions"
+              ],
+              "BrazeAI TM": [
+                "Agent Console enhancements",
+                "Agentic Standards for more Canvas steps",
+                "Decisioning Studio Go email stats split by customer group"
+              ],
+              "Orchestration": [
+                "SCIM provisioning for IdP groups",
+                "Entry and exit rules in Export Canvas details"
+              ],
+              "Channels & Touchpoints": [
+                "WhatsApp carousel messages—API sending",
+                "Liquid tags for subscription group unsubscribes and WhatsApp username",
+                "Shopify Banners",
+                "Shopify SMS double opt-in",
+                "Shopify segments",
+                "Multi-channel preference management on landing pages",
+                "Custom domain migration for SMS and RCS",
+                "SMS intelligent opt-out"
+              ],
+              "Partnerships": [
+                "EdgeKit - Message Orchestration - Templates",
+                "Litecard - Additional Channels - Mobile Wallet",
+                "Referral Factory - Message Personalization - Referrals",
+                "Snowflake Cortex AI - AI Model Provider",
+                "Storyblok - Message Orchestration"
+              ],
+              "SDK": [
+                "SDK breaking updates",
+                "Summary of recent SDK features and fixes"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Klaviyo",
+          "url": "https://www.klaviyo.com/whats-new",
+          "new": [
+            "One-tap Shop sign-ups (2026-12-10)",
+            "Per User Budgets in Composer (2026-12-10)",
+            "Bulk Delete Geofences (2026-12-10)",
+            "Mobile SDK queueing improvements (2026-12-10)",
+            "On-Device Preview in In-App Forms (2026-12-10)",
+            "Improved Search in Helpdesk (2026-12-10)",
+            "Faster Campaigns (2026-12-09)",
+            "Create a Klaviyo signup form in Composer (2026-12-09)"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "summary": null,

@@ -1,6 +1,6 @@
 {
   "Attentive": {
-    "checked": "2026-12-10",
+    "checked": "2026-12-11",
     "entries": [
       "Recent announcements and press releases",
       "In the news",
@@ -28,7 +28,7 @@
     ]
   },
   "Attentive release notes": {
-    "checked": "2026-12-10",
+    "checked": "2026-12-11",
     "entries": [
       "Release Notes - Q3 2025: Analytics Dashboard",
       "Release Notes - Q3 2025: Yotpo Integration",
@@ -85,7 +85,7 @@
     ]
   },
   "Braze": {
-    "checked": "2026-12-10",
+    "checked": "2026-12-11",
     "entries": [
       "2026 Release Notes",
       "https://www.braze.com/docs/releases/2026/1_8_26",
@@ -99,7 +99,8 @@
       "https://www.braze.com/docs/releases/2026/8_20_26",
       "https://www.braze.com/docs/releases/2026/9_17_26",
       "https://www.braze.com/docs/releases/2026/10_15_26",
-      "https://www.braze.com/docs/releases/2026/11_12_26"
+      "https://www.braze.com/docs/releases/2026/11_12_26",
+      "https://www.braze.com/docs/releases/2026/12_10_26"
     ]
   },
   "Canary": {
@@ -147,8 +148,16 @@
     ]
   },
   "Klaviyo": {
-    "checked": "2026-12-10",
+    "checked": "2026-12-11",
     "entries": [
+      "One-tap Shop sign-ups (2026-12-10)",
+      "Per User Budgets in Composer (2026-12-10)",
+      "Bulk Delete Geofences (2026-12-10)",
+      "Mobile SDK queueing improvements (2026-12-10)",
+      "On-Device Preview in In-App Forms (2026-12-10)",
+      "Improved Search in Helpdesk (2026-12-10)",
+      "Faster Campaigns (2026-12-09)",
+      "Create a Klaviyo signup form in Composer (2026-12-09)",
       "Enhanced bulk actions in Forms (2026-12-08)",
       "Ctrl+F in Flow Builder (2026-12-08)",
       "Shopify unsubscribes carry over to Klaviyo (2026-12-08)",

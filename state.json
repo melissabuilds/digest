@@ -1,6 +1,6 @@
 {
   "Attentive": {
-    "checked": "2026-12-11",
+    "checked": "2026-12-12",
     "entries": [
       "Recent announcements and press releases",
       "In the news",
@@ -28,7 +28,7 @@
     ]
   },
   "Attentive release notes": {
-    "checked": "2026-12-11",
+    "checked": "2026-12-12",
     "entries": [
       "Release Notes - Q3 2025: Analytics Dashboard",
       "Release Notes - Q3 2025: Yotpo Integration",
@@ -85,7 +85,7 @@
     ]
   },
   "Braze": {
-    "checked": "2026-12-11",
+    "checked": "2026-12-12",
     "entries": [
       "2026 Release Notes",
       "https://www.braze.com/docs/releases/2026/1_8_26",
@@ -148,11 +148,13 @@
     ]
   },
   "Klaviyo": {
-    "checked": "2026-12-11",
+    "checked": "2026-12-12",
     "entries": [
+      "Send test previews in a Flow (2026-12-11)",
       "One-tap Shop sign-ups (2026-12-10)",
       "Per User Budgets in Composer (2026-12-10)",
       "Bulk Delete Geofences (2026-12-10)",
+      "Publish & Un-publish Forms with Composer (2026-12-10)",
       "Mobile SDK queueing improvements (2026-12-10)",
       "On-Device Preview in In-App Forms (2026-12-10)",
       "Improved Search in Helpdesk (2026-12-10)",

@@ -1,6 +1,6 @@
 {
   "Attentive": {
-    "checked": "2026-12-12",
+    "checked": "2026-12-15",
     "entries": [
       "Recent announcements and press releases",
       "In the news",
@@ -28,7 +28,7 @@
     ]
   },
   "Attentive release notes": {
-    "checked": "2026-12-12",
+    "checked": "2026-12-15",
     "entries": [
       "Release Notes - Q3 2025: Analytics Dashboard",
       "Release Notes - Q3 2025: Yotpo Integration",
@@ -85,7 +85,7 @@
     ]
   },
   "Braze": {
-    "checked": "2026-12-12",
+    "checked": "2026-12-15",
     "entries": [
       "2026 Release Notes",
       "https://www.braze.com/docs/releases/2026/1_8_26",
@@ -148,9 +148,15 @@
     ]
   },
   "Klaviyo": {
-    "checked": "2026-12-12",
+    "checked": "2026-12-15",
     "entries": [
-      "Send test previews in a Flow (2026-12-11)",
+      "Composer Mobile App iOS and Android 1.5: Helpdesk in the app (2026-12-14)",
+      "\"Add personalization\" in the profile picker is now \"Add dynamic content\" (2026-12-14)",
+      "WhatsApp transactional consent in Segments and Flows (2026-12-12)",
+      "Delete Old Spam (2026-12-11)",
+      "Review up to 10 email previews in a Flow (2026-12-11)",
+      "Squarespace Integration Launch (2026-12-11)",
+      "Read Receipts for Inbound WhatsApp Messages (2026-12-11)",
       "One-tap Shop sign-ups (2026-12-10)",
       "Per User Budgets in Composer (2026-12-10)",
       "Bulk Delete Geofences (2026-12-10)",

@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-15",
   "runs": [
+    {
+      "date": "2026-12-15",
+      "summary": null,
+      "findings": [
+        {
+          "name": "Klaviyo",
+          "url": "https://www.klaviyo.com/whats-new",
+          "new": [
+            "Composer Mobile App iOS and Android 1.5: Helpdesk in the app (2026-12-14)",
+            "\"Add personalization\" in the profile picker is now \"Add dynamic content\" (2026-12-14)",
+            "WhatsApp transactional consent in Segments and Flows (2026-12-12)",
+            "Delete Old Spam (2026-12-11)",
+            "Review up to 10 email previews in a Flow (2026-12-11)",
+            "Squarespace Integration Launch (2026-12-11)",
+            "Read Receipts for Inbound WhatsApp Messages (2026-12-11)"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "summary": null,

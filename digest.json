@@ -1,6 +1,61 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "runs": [
+    {
+      "date": "2026-12-16",
+      "summary": null,
+      "findings": [
+        {
+          "name": "Attentive",
+          "url": "https://help.attentive.com/hc/en-us/sections/41724068404500-Release-Notes",
+          "new": [
+            "https://help.attentive.com/hc/en-us/articles/51175161063316-Release-Notes-Q3-2026"
+          ],
+          "details": {
+            "https://help.attentive.com/hc/en-us/articles/51175161063316-Release-Notes-Q3-2026": {
+              "Generally Available": [
+                "AI Grow: Turn more website traffic into subscribers",
+                "Deliverability Dashboard: Monitor email deliverability health at a glance",
+                "Journeys List Updates: Find and review Journeys faster with improved list controls",
+                "Product Affinity Segments: Build audiences around known product and category interests",
+                "Subscriber List Uploads: Manage subscriber data on your schedule with self-service list uploads",
+                "Downloadable Invoices: Get invoices when you need them with easy, on-demand downloads",
+                "Channel ROAS Reporting: Measure return by channel with Email and Text ROAS reporting",
+                "Expanded Segment Selection: Build more precise campaign audiences with up to 20 segments",
+                "Updates to Sign-up Bubble Display Logic: Give shoppers another chance to subscribe with immediate sign-up bubbles",
+                "Subscriber Previews: Preview message personalization with real data",
+                "Enhanced Journey Metrics: Quickly understand Journeys performance with new subscriber flow and message performance metrics",
+                "Variant-Level Back in Stock Journeys: Reach more shoppers",
+                "Updates to Back-in-Stock and Low Inventory Trigger Criteria: Refine Back-in-Stock and Low Inventory audiences with view and add-to-cart signals",
+                "Content Creator Permissions: Protect campaign approvals with separate content creation and sending permissions",
+                "Campaign A/B Test Statistical Significance Labels: Easily identify winning campaign variants with statistically significant A/B test results",
+                "Email Suppression Lists: Streamline email suppressions",
+                "Email Preference Collection: Keep subscribers engaged with smarter preference collection",
+                "Email Error Navigation: Find and fix email design errors faster",
+                "Expanded Liquid Support: Unlock the full power of Liquid code",
+                "Email Double Opt-In: Build a more engaged list",
+                "RCS Test Message Labels: Easily identify RCS test messages",
+                "RCS-Specific UTM Tracking: Measure RCS performance more accurately",
+                "Text Welcome A/B Testing: Improve text welcome performance with up to six A/B test variants",
+                "Set a new Default Welcome Journey: Keep your welcome program current"
+              ],
+              "Open Beta": [
+                "Attentive MCP Server: Connect your AI assistant to Attentive",
+                "Reporting Agent: Understand what changed, why it happened, and what to do next",
+                "Two-tap for RCS for Business: Ensure your rich messages always get read",
+                "Campaign-Level Deliverability Reporting: Understand campaign deliverability in one view",
+                "Canva Integration: Bring Canva designs into Attentive",
+                "Email AI Brand Foundations: Create AI-generated emails that stay true to your brand",
+                "Push Local-Time Scheduling: Reach app users at the right time",
+                "Personalized Push Deep Links: Guide every subscriber to their next best app experience",
+                "Push A/B Testing: Test and optimize your push notification strategy",
+                "Custom Calendar Start Date: Match Attentive reporting to your business calendar"
+              ]
+            }
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "summary": null,

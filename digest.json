@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "runs": [
+    {
+      "date": "2026-12-17",
+      "summary": null,
+      "findings": [
+        {
+          "name": "Klaviyo",
+          "url": "https://www.klaviyo.com/whats-new",
+          "new": [
+            "Send-time A/B tests in Composer (2026-12-14)",
+            "Boulevard and Zenoti Application Objects (2026-12-14)"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "summary": null,

@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "runs": [
+    {
+      "date": "2026-12-18",
+      "summary": null,
+      "findings": [
+        {
+          "name": "Klaviyo",
+          "url": "https://www.klaviyo.com/whats-new",
+          "new": [
+            "Anser Instagram DMs in Customer Agent (2026-12-17)",
+            "Custom HTML Enhancement (2026-12-16)"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "summary": null,

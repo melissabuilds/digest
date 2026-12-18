@@ -1,6 +1,6 @@
 {
   "Attentive": {
-    "checked": "2026-12-17",
+    "checked": "2026-12-18",
     "entries": [
       "Recent announcements and press releases",
       "In the news",
@@ -28,7 +28,7 @@
     ]
   },
   "Attentive release notes": {
-    "checked": "2026-12-17",
+    "checked": "2026-12-18",
     "entries": [
       "Release Notes - Q3 2025: Analytics Dashboard",
       "Release Notes - Q3 2025: Yotpo Integration",
@@ -92,7 +92,7 @@
     ]
   },
   "Braze": {
-    "checked": "2026-12-17",
+    "checked": "2026-12-18",
     "entries": [
       "2026 Release Notes",
       "https://www.braze.com/docs/releases/2026/1_8_26",
@@ -155,12 +155,14 @@
     ]
   },
   "Klaviyo": {
-    "checked": "2026-12-17",
+    "checked": "2026-12-18",
     "entries": [
+      "Anser Instagram DMs in Customer Agent (2026-12-17)",
       "Routines in Composer (2026-12-16)",
       "Event ideas in Live Events (2026-12-16)",
       "Use RFM customer groups in Personalized Content in Flows (2026-12-16)",
       "Import locations from Square in Location Hub (2026-12-16)",
+      "Custom HTML Enhancement (2026-12-16)",
       "Access Composer from Shopify Sidekick (2026-12-16)",
       "Preview and review enhancements in Campaigns (2026-12-15)",
       "Settings Enhancement (2026-12-15)",

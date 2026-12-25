@@ -1,6 +1,50 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-25",
   "runs": [
+    {
+      "date": "2026-12-25",
+      "summary": null,
+      "findings": [
+        {
+          "name": "Klaviyo",
+          "url": "https://www.klaviyo.com/whats-new",
+          "new": [
+            "Klaviyo DE (2026-11-10)",
+            "Klaviyo AU (2026-03-26)",
+            "Klaviyo UK (2026-11-10)",
+            "Klaviyo SG (2026-03-26)",
+            "Klaviyo (2026-12-15)",
+            "Klaviyo ES (2026-11-10)",
+            "Klaviyo FR (2026-11-10)",
+            "Klaviyo IT (2026-11-10)",
+            "Dynamic Content in Forms (Web & In-App) (2026-12-22)",
+            "TikTok Shop shoppers in Klaviyo (2026-12-22)",
+            "Automate the appointment journey in Wix (2026-12-21)",
+            "CC/Forward Support in Helpdesk (2026-12-21)",
+            "Two-way profile sync with Wix Contacts (2026-12-21)",
+            "Connector upgrades for Customer Agent (2026-12-21)",
+            "Sentiment routing rules in Helpdesk (2026-12-21)",
+            "Activity Logs API (2026-12-21)",
+            "Rate and Improve Customer Service conversations with Composer (2026-12-21)",
+            "Find broken blocks in the drag-and-drop editor (2026-12-21)",
+            "Personalized Content for RCS Rich Cards (2026-12-21)",
+            "Profile activity in form analytics (2026-12-21)",
+            "Build a form A/B test with Composer (2026-12-21)",
+            "Kiosk mode in Forms and Web (2026-12-21)",
+            "Custom CSS & HTML in Forms (2026-12-21)",
+            "Personalization Lift Reporting (2026-12-21)",
+            "Product Recommendation Improvements (2026-12-21)",
+            "Composer Per User Budgets (2026-12-21)",
+            "Smarter Flow Filters (2026-12-21)",
+            "Toast Catalogs available in Object Blocks and Feeds (2026-12-18)",
+            "Answer Instagram DMs in Customer Agent (2026-12-17)",
+            "Translations with Composer (2026-12-16)",
+            "Personalized Content (2026-11-09)",
+            "New API Revision 2026-04-15 (2026-04-17)"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "summary": null,
